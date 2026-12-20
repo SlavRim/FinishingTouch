@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Finishing Touches By The Best Builder</name>
+	<authors>
+		<li>Sl4vP0weR</li>
+		<li>miyamiya</li>
+	</authors>
+	<supportedVersions>
+		<li>1.3</li>
+		<li>1.4</li>
+		<li>1.5</li>
+		<li>1.6</li>
+		<li>1.7</li>
+	</supportedVersions>
+	<modDependencies>
+		<li>
+			<packageId>brrainz.harmony</packageId>
+			<displayName>Harmony</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+			<downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+		</li>
+	</modDependencies>
+	<incompatibleWith>
+		<li>hatti.qualitybuilder</li>
+	</incompatibleWith>
+	<packageId>Sl4vP0weR.FinishingTouch</packageId>
+	<url>https://github.com/SlavRim/FinishingTouch</url>
+	<description><![CDATA[Anyone can haul materials and do the bulk of the construction work, but only your <b>best builders</b> may put the finishing touch on a building that has quality. That last step decides the building's quality, so your masterwork statues and beds no longer depend on whoever happened to be nearby.
+
+Supports RimWorld <b>1.3, 1.4, 1.5, 1.6 and 1.7</b>.
+
+<b>How it works</b>
+• On each map, the colonist with the highest <b>Construction</b> skill is picked as the best builder. Only player-controlled colonists with Construction work enabled at a high enough priority count; ties go to the higher work priority.
+• Other colonists build the frame up to the last moment and then leave it for the best builder.
+• Buildings without quality (walls, floors, conduits…) are not affected.
+• <b>Orders always win</b>: a colonist you order to build a frame (right-click, or prioritized work) may finish it, even if they are not the best builder.
+• The best builder list is refreshed every in-game hour, and whenever work priorities or inspirations change.
+
+<b>Settings</b>
+Click the <b>Finishing Touch</b> icon (a stack of bricks) in the bottom-right corner of the screen to open the settings window. Settings are saved with each save file.
+
+• <b>On/off switch</b> for the whole mod.
+• <b>Best builder</b>: the current pick, their skill and priority, and a button to refresh the list now.
+• <b>Priority</b>: only colonists with Construction at this priority or better are considered.
+• <b>Several builders</b>: allow more than one colonist to finish buildings, by either
+    • <b>Static</b>: everyone with a Construction skill of at least N, or
+    • <b>Relative</b>: everyone within N levels of the best builder.
+• <b>Skill corrections</b> used to rank builders:
+    • <b>Inspired creativity</b>: add a bonus to the skill (default +4), or exclude inspired colonists instead.
+    • <b>Production specialist</b> (Ideology): add a bonus to the skill (default +2).
+
+<b>Compatibility</b>
+• Safe to add to or remove from an existing save.
+• <b>Replace Stuff</b>: replace frames are handled like normal frames.
+• <b>Incompatible with QualityBuilder</b>: the two mods don't cause errors, but together they can stop construction from ever finishing.
+• With Dev Mode on, every allowed or refused finishing touch is logged with the reason.
+
+<b>Languages</b>
+English, Japanese, Chinese (Simplified and Traditional), German, Russian, Spanish and Spanish (Latin America).
+
+<b>Credits</b>
+• Original mod by <b>miyamiya</b>.
+• Chinese translation by <b>塔洛斯</b>.
+• Ported to RimWorld 1.5–1.7 by <b>Sl4vP0weR</b>.]]></description>
+</ModMetaData>

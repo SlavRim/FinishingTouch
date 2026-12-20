@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<FT_IconTooltip>Configuración de Finishing Touch</FT_IconTooltip>
+
+<FT_EnableState>Finishing Touch {0}</FT_EnableState>
+<FT_EnableState_Enable>habilitado</FT_EnableState_Enable>
+<FT_EnableState_Disable>deshabilitado</FT_EnableState_Disable>
+
+<FT_BestPawnLabel>Mejor constructor</FT_BestPawnLabel>
+<FT_BestPawnNotFound>No se encontró ningún constructor adecuado.</FT_BestPawnNotFound>
+
+<FT_ChoiceBestPawnOptionLabel>Opciones de selección del mejor constructor</FT_ChoiceBestPawnOptionLabel>
+<FT_ChoiceBestPawnOptionPriorityLabel>Prioridad</FT_ChoiceBestPawnOptionPriorityLabel>
+<FT_ChoiceBestPawnOptionPriorityValue>Prioridad {0}</FT_ChoiceBestPawnOptionPriorityValue>
+<FT_ChoiceBestPawnOptionPriorityTips>Solo se elegirán constructores con un valor de prioridad de {0} o menos.</FT_ChoiceBestPawnOptionPriorityTips>
+
+<FT_AddLevelLabel>Corrección de habilidad del mejor constructor</FT_AddLevelLabel>
+<FT_AddLevelByInspireLabel>Inspiración artística</FT_AddLevelByInspireLabel>
+<FT_NotBuildInspireLabel>Excluir a los constructores con inspiración artística.</FT_NotBuildInspireLabel>
+<FT_AddLevelByInspireValue>Corrección +{0}</FT_AddLevelByInspireValue>
+<FT_AddLevelByInspireOnTips>Se evalúa con la habilidad + {0}.</FT_AddLevelByInspireOnTips>
+<FT_AddLevelByInspireOffTips>No se aplica ninguna corrección.</FT_AddLevelByInspireOffTips>
+
+<FT_AddLevelByRoleEffectLabel>Especialista industrial</FT_AddLevelByRoleEffectLabel>
+<FT_AddLevelByRoleEffectValue>Corrección +{0}</FT_AddLevelByRoleEffectValue>
+<FT_AddLevelByRoleEffectOnTips>Se evalúa con la habilidad + {0}.</FT_AddLevelByRoleEffectOnTips>
+<FT_AddLevelByRoleEffectOffTips>No se aplica ninguna corrección.</FT_AddLevelByRoleEffectOffTips>
+
+<FT_AllowMultiBuilder>Permitir elegir varios constructores</FT_AllowMultiBuilder>
+<FT_ThresholdTypeStaticLabel>Fijo</FT_ThresholdTypeStaticLabel>
+<FT_StaticSkillThresholdGEValue>Habilidad de {0} o más</FT_StaticSkillThresholdGEValue>
+<FT_StaticSkillThresholdGETips>Permite constructores con habilidad de {0} o más.</FT_StaticSkillThresholdGETips>
+<FT_ThresholdTypeDynamicLabel>Relativo</FT_ThresholdTypeDynamicLabel>
+<FT_DynamicSkillNegativeCorrectionValue>(MEJOR HABILIDAD - {0}) o más</FT_DynamicSkillNegativeCorrectionValue>
+<FT_DynamicSkillNegativeCorrectionTips>Permite constructores con habilidad de (MEJOR HABILIDAD - {0}) o más.</FT_DynamicSkillNegativeCorrectionTips>
+<FT_AndNumOthers>Y {0} más.</FT_AndNumOthers>
+
+</LanguageData>

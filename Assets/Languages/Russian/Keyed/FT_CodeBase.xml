@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<FT_IconTooltip>Настройки Finishing Touch</FT_IconTooltip>
+
+<FT_EnableState>Finishing Touch {0}</FT_EnableState>
+<FT_EnableState_Enable>включён</FT_EnableState_Enable>
+<FT_EnableState_Disable>выключен</FT_EnableState_Disable>
+
+<FT_BestPawnLabel>Лучший строитель</FT_BestPawnLabel>
+<FT_BestPawnNotFound>Подходящий строитель не найден.</FT_BestPawnNotFound>
+
+<FT_ChoiceBestPawnOptionLabel>Параметры выбора лучшего строителя</FT_ChoiceBestPawnOptionLabel>
+<FT_ChoiceBestPawnOptionPriorityLabel>Приоритет</FT_ChoiceBestPawnOptionPriorityLabel>
+<FT_ChoiceBestPawnOptionPriorityValue>Приоритет {0}</FT_ChoiceBestPawnOptionPriorityValue>
+<FT_ChoiceBestPawnOptionPriorityTips>Выбираются только строители со значением приоритета не больше {0}.</FT_ChoiceBestPawnOptionPriorityTips>
+
+<FT_AddLevelLabel>Поправка навыка лучшего строителя</FT_AddLevelLabel>
+<FT_AddLevelByInspireLabel>Творческий подъём</FT_AddLevelByInspireLabel>
+<FT_NotBuildInspireLabel>Исключать строителей в творческом подъёме.</FT_NotBuildInspireLabel>
+<FT_AddLevelByInspireValue>Поправка +{0}</FT_AddLevelByInspireValue>
+<FT_AddLevelByInspireOnTips>Оценка по навыку + {0}.</FT_AddLevelByInspireOnTips>
+<FT_AddLevelByInspireOffTips>Поправка не учитывается.</FT_AddLevelByInspireOffTips>
+
+<FT_AddLevelByRoleEffectLabel>Специалист по производству</FT_AddLevelByRoleEffectLabel>
+<FT_AddLevelByRoleEffectValue>Поправка +{0}</FT_AddLevelByRoleEffectValue>
+<FT_AddLevelByRoleEffectOnTips>Оценка по навыку + {0}.</FT_AddLevelByRoleEffectOnTips>
+<FT_AddLevelByRoleEffectOffTips>Поправка не учитывается.</FT_AddLevelByRoleEffectOffTips>
+
+<FT_AllowMultiBuilder>Разрешить выбор нескольких строителей</FT_AllowMultiBuilder>
+<FT_ThresholdTypeStaticLabel>Фиксированный</FT_ThresholdTypeStaticLabel>
+<FT_StaticSkillThresholdGEValue>Навык {0} и выше</FT_StaticSkillThresholdGEValue>
+<FT_StaticSkillThresholdGETips>Разрешить строителей с навыком {0} и выше.</FT_StaticSkillThresholdGETips>
+<FT_ThresholdTypeDynamicLabel>Относительный</FT_ThresholdTypeDynamicLabel>
+<FT_DynamicSkillNegativeCorrectionValue>(ЛУЧШИЙ НАВЫК - {0}) и выше</FT_DynamicSkillNegativeCorrectionValue>
+<FT_DynamicSkillNegativeCorrectionTips>Разрешить строителей с навыком (ЛУЧШИЙ НАВЫК - {0}) и выше.</FT_DynamicSkillNegativeCorrectionTips>
+<FT_AndNumOthers>И ещё {0}.</FT_AndNumOthers>
+
+</LanguageData>

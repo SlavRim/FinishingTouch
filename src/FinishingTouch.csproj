@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<Project Sdk="SlavRim.ModSdk">
+
+    <PropertyGroup>
+        <ModName>FinishingTouch</ModName>
+        <RootNamespace>FinishingTouch</RootNamespace>
+        <PackageId>Sl4vP0weR.FinishingTouch</PackageId>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Lib.Harmony" Version="2.3.3" ExcludeAssets="runtime" PrivateAssets="all"/>
+    </ItemGroup>
+
+</Project>

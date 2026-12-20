@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+<FT_IconTooltip>Finishing Touch – Einstellungen</FT_IconTooltip>
+
+<FT_EnableState>Finishing Touch {0}</FT_EnableState>
+<FT_EnableState_Enable>aktiviert</FT_EnableState_Enable>
+<FT_EnableState_Disable>deaktiviert</FT_EnableState_Disable>
+
+<FT_BestPawnLabel>Bester Baumeister</FT_BestPawnLabel>
+<FT_BestPawnNotFound>Kein geeigneter Baumeister gefunden.</FT_BestPawnNotFound>
+
+<FT_ChoiceBestPawnOptionLabel>Auswahloptionen für den besten Baumeister</FT_ChoiceBestPawnOptionLabel>
+<FT_ChoiceBestPawnOptionPriorityLabel>Priorität</FT_ChoiceBestPawnOptionPriorityLabel>
+<FT_ChoiceBestPawnOptionPriorityValue>Priorität {0}</FT_ChoiceBestPawnOptionPriorityValue>
+<FT_ChoiceBestPawnOptionPriorityTips>Nur Baumeister mit einem Prioritätswert von {0} oder kleiner werden ausgewählt.</FT_ChoiceBestPawnOptionPriorityTips>
+
+<FT_AddLevelLabel>Fertigkeitskorrektur für den besten Baumeister</FT_AddLevelLabel>
+<FT_AddLevelByInspireLabel>Kreative Eingebung</FT_AddLevelByInspireLabel>
+<FT_NotBuildInspireLabel>Baumeister mit kreativer Eingebung ausschließen.</FT_NotBuildInspireLabel>
+<FT_AddLevelByInspireValue>Korrektur +{0}</FT_AddLevelByInspireValue>
+<FT_AddLevelByInspireOnTips>Bewertung mit Fertigkeitswert + {0}.</FT_AddLevelByInspireOnTips>
+<FT_AddLevelByInspireOffTips>Keine Korrektur.</FT_AddLevelByInspireOffTips>
+
+<FT_AddLevelByRoleEffectLabel>Produktionsspezialist</FT_AddLevelByRoleEffectLabel>
+<FT_AddLevelByRoleEffectValue>Korrektur +{0}</FT_AddLevelByRoleEffectValue>
+<FT_AddLevelByRoleEffectOnTips>Bewertung mit Fertigkeitswert + {0}.</FT_AddLevelByRoleEffectOnTips>
+<FT_AddLevelByRoleEffectOffTips>Keine Korrektur.</FT_AddLevelByRoleEffectOffTips>
+
+<FT_AllowMultiBuilder>Mehrere Baumeister zulassen</FT_AllowMultiBuilder>
+<FT_ThresholdTypeStaticLabel>Fest</FT_ThresholdTypeStaticLabel>
+<FT_StaticSkillThresholdGEValue>Fertigkeit {0} oder höher</FT_StaticSkillThresholdGEValue>
+<FT_StaticSkillThresholdGETips>Baumeister mit Fertigkeit {0} oder höher zulassen.</FT_StaticSkillThresholdGETips>
+<FT_ThresholdTypeDynamicLabel>Relativ</FT_ThresholdTypeDynamicLabel>
+<FT_DynamicSkillNegativeCorrectionValue>(BESTE FERTIGKEIT - {0}) oder höher</FT_DynamicSkillNegativeCorrectionValue>
+<FT_DynamicSkillNegativeCorrectionTips>Baumeister mit Fertigkeit (BESTE FERTIGKEIT - {0}) oder höher zulassen.</FT_DynamicSkillNegativeCorrectionTips>
+<FT_AndNumOthers>Und {0} weitere.</FT_AndNumOthers>
+
+</LanguageData>
