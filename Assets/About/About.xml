@@ -27,8 +27,6 @@
 	<url>https://github.com/SlavRim/FinishingTouch</url>
 	<description><![CDATA[Anyone can haul materials and do the bulk of the construction work, but only your <b>best builders</b> may put the finishing touch on a building that has quality. That last step decides the building's quality, so your masterwork statues and beds no longer depend on whoever happened to be nearby.
 
-Supports RimWorld <b>1.3, 1.4, 1.5, 1.6 and 1.7</b>.
-
 <b>How it works</b>
 • On each map, the colonist with the highest <b>Construction</b> skill is picked as the best builder. Only player-controlled colonists with Construction work enabled at a high enough priority count; ties go to the higher work priority.
 • Other colonists build the frame up to the last moment and then leave it for the best builder.
@@ -59,7 +57,7 @@ Click the <b>Finishing Touch</b> icon (a stack of bricks) in the bottom-right co
 English, Japanese, Chinese (Simplified and Traditional), German, Russian, Spanish and Spanish (Latin America).
 
 <b>Credits</b>
-• Original mod by <b>miyamiya</b>.
-• Chinese translation by <b>塔洛斯</b>.
-• Ported to RimWorld 1.5–1.7 by <b>Sl4vP0weR</b>.]]></description>
+• Original mod (https://steamcommunity.com/sharedfiles/filedetails/?id=2851645155) by <b>miyamiya</b>.
+• Source code (https://github.com/SlavRim/FinishingTouch)
+• Chinese translation by <b>塔洛斯</b>.]]></description>
 </ModMetaData>

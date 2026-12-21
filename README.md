@@ -4,16 +4,10 @@ A RimWorld mod that leaves the finishing touch on quality buildings to your best
 
 ## Description
 
-The part of this section between the `DESCRIPTION` markers is the mod's description.
-`rim-mod-tool sync` writes it to `Assets/About/About.xml` for the in-game mod list, and
-`rim-mod-tool publish` uploads it to the Steam Workshop as BBCode. Edit it here, not in `About.xml`.
-
 <!-- DESCRIPTION:START -->
 Anyone can haul materials and do the bulk of the construction work, but only your **best builders**
 may put the finishing touch on a building that has quality. That last step decides the building's
 quality, so your masterwork statues and beds no longer depend on whoever happened to be nearby.
-
-Supports RimWorld **1.3, 1.4, 1.5, 1.6 and 1.7**.
 
 ### How it works
 
@@ -55,9 +49,9 @@ English, Japanese, Chinese (Simplified and Traditional), German, Russian, Spanis
 
 ### Credits
 
-- Original mod by **miyamiya**.
+- [Original mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2851645155) by **miyamiya**.
+- [Source code](https://github.com/SlavRim/FinishingTouch)
 - Chinese translation by **塔洛斯**.
-- Ported to RimWorld 1.5–1.7 by **Sl4vP0weR**.
 <!-- DESCRIPTION:END -->
 
 ## Requirements
